@@ -1,0 +1,2 @@
+flask>=3.0
+cryptography  # HTTPS=1 (폰 GPS용 임시 https)에 필요
